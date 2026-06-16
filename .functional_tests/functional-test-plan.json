@@ -1,0 +1,96 @@
+{
+  "strategy": "source_analyzed_functional_tests",
+  "planning": {
+    "mode": "deterministic_source_analysis",
+    "llmEnhanced": false,
+    "schemaVersion": "functional-test-plan.v3",
+    "endpointsDetected": 7,
+    "uiRoutesDetected": 0,
+    "pagesAnalyzed": 1,
+    "message": "Generated from deep source analysis: 7 API endpoint(s), 0 UI route(s), 1 page(s) analyzed for forms/fields/headings. Tests use actual form field names, page titles, and business flows.",
+    "llmProvider": "groq",
+    "llmMessage": "LLM returned no valid additional functional tests; deterministic plan retained."
+  },
+  "tests": [
+    {
+      "name": "GET /api/attendance/fetch returns success (AttendanceController)",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "GET",
+      "path": "/api/attendance/fetch",
+      "expectedStatus": 200,
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController"
+    },
+    {
+      "name": "GET /api/attendance/ returns success (AttendanceController)",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "GET",
+      "path": "/api/attendance/",
+      "expectedStatus": 200,
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController"
+    },
+    {
+      "name": "POST /api/attendance/send-email returns success (AttendanceController)",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "POST",
+      "path": "/api/attendance/send-email",
+      "expectedStatus": 200,
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController"
+    },
+    {
+      "name": "GET /api/attendance/history returns success (AttendanceController)",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "GET",
+      "path": "/api/attendance/history",
+      "expectedStatus": 200,
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController"
+    },
+    {
+      "name": "GET /api/attendance/send-email-html returns success (AttendanceController)",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "GET",
+      "path": "/api/attendance/send-email-html",
+      "expectedStatus": 200,
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController"
+    },
+    {
+      "name": "GET /api/attendance/send-weekly-email-html returns success (AttendanceController)",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "GET",
+      "path": "/api/attendance/send-weekly-email-html",
+      "expectedStatus": 200,
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController"
+    },
+    {
+      "name": "GET /api/attendance/weekly-preview returns success (AttendanceController)",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "GET",
+      "path": "/api/attendance/weekly-preview",
+      "expectedStatus": 200,
+      "source_file": "AttendanceController.java",
+      "controller": "AttendanceController"
+    },
+    {
+      "name": "Spring Boot actuator health endpoint responds",
+      "tool": "REST_ASSURED",
+      "type": "api",
+      "method": "GET",
+      "path": "/actuator/health",
+      "expectedStatus": 200,
+      "source_file": "auto-configured",
+      "controller": "SpringBootActuator"
+    }
+  ]
+}

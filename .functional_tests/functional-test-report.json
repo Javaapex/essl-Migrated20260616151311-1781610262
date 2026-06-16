@@ -1,0 +1,230 @@
+{
+  "jobId": "default",
+  "status": "ready",
+  "applicationProfile": {
+    "applicationType": "SPRING_BOOT_REST_API",
+    "frameworkSignals": {
+      "springBoot": true,
+      "restController": true,
+      "mvcController": false,
+      "uiFramework": null,
+      "legacyEnterprise": false,
+      "openApiSpec": null,
+      "springBootPackage": "com.example.project"
+    },
+    "recommendedFunctionalTools": [
+      "REST_ASSURED"
+    ],
+    "endpoints": [
+      {
+        "method": "GET",
+        "path": "/api/attendance/fetch",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "method": "GET",
+        "path": "/api/attendance/",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "method": "POST",
+        "path": "/api/attendance/send-email",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "method": "GET",
+        "path": "/api/attendance/history",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "method": "GET",
+        "path": "/api/attendance/send-email-html",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "method": "GET",
+        "path": "/api/attendance/send-weekly-email-html",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "method": "GET",
+        "path": "/api/attendance/weekly-preview",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      }
+    ],
+    "uiRoutes": [],
+    "runtime": {
+      "requiresServerStartup": true,
+      "defaultPort": 8080,
+      "allocatedPort": 53910,
+      "baseUrl": "http://localhost:53910"
+    }
+  },
+  "testPlan": {
+    "strategy": "source_analyzed_functional_tests",
+    "planning": {
+      "mode": "deterministic_source_analysis",
+      "llmEnhanced": false,
+      "schemaVersion": "functional-test-plan.v3",
+      "endpointsDetected": 7,
+      "uiRoutesDetected": 0,
+      "pagesAnalyzed": 1,
+      "message": "Generated from deep source analysis: 7 API endpoint(s), 0 UI route(s), 1 page(s) analyzed for forms/fields/headings. Tests use actual form field names, page titles, and business flows.",
+      "llmProvider": "groq",
+      "llmMessage": "LLM returned no valid additional functional tests; deterministic plan retained."
+    },
+    "tests": [
+      {
+        "name": "GET /api/attendance/fetch returns success (AttendanceController)",
+        "tool": "REST_ASSURED",
+        "type": "api",
+        "method": "GET",
+        "path": "/api/attendance/fetch",
+        "expectedStatus": 200,
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "name": "GET /api/attendance/ returns success (AttendanceController)",
+        "tool": "REST_ASSURED",
+        "type": "api",
+        "method": "GET",
+        "path": "/api/attendance/",
+        "expectedStatus": 200,
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "name": "POST /api/attendance/send-email returns success (AttendanceController)",
+        "tool": "REST_ASSURED",
+        "type": "api",
+        "method": "POST",
+        "path": "/api/attendance/send-email",
+        "expectedStatus": 200,
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "name": "GET /api/attendance/history returns success (AttendanceController)",
+        "tool": "REST_ASSURED",
+        "type": "api",
+        "method": "GET",
+        "path": "/api/attendance/history",
+        "expectedStatus": 200,
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "name": "GET /api/attendance/send-email-html returns success (AttendanceController)",
+        "tool": "REST_ASSURED",
+        "type": "api",
+        "method": "GET",
+        "path": "/api/attendance/send-email-html",
+        "expectedStatus": 200,
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "name": "GET /api/attendance/send-weekly-email-html returns success (AttendanceController)",
+        "tool": "REST_ASSURED",
+        "type": "api",
+        "method": "GET",
+        "path": "/api/attendance/send-weekly-email-html",
+        "expectedStatus": 200,
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "name": "GET /api/attendance/weekly-preview returns success (AttendanceController)",
+        "tool": "REST_ASSURED",
+        "type": "api",
+        "method": "GET",
+        "path": "/api/attendance/weekly-preview",
+        "expectedStatus": 200,
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "name": "Spring Boot actuator health endpoint responds",
+        "tool": "REST_ASSURED",
+        "type": "api",
+        "method": "GET",
+        "path": "/actuator/health",
+        "expectedStatus": 200,
+        "source_file": "auto-configured",
+        "controller": "SpringBootActuator"
+      }
+    ]
+  },
+  "generatedFiles": [
+    "restassured/src/test/java/GeneratedRestAssuredFunctionalTest.java",
+    "restassured/pom.xml"
+  ],
+  "runtime": {
+    "status": "ready",
+    "executionMode": "external_validation",
+    "containerRequired": false,
+    "containerAvailable": false,
+    "containerBinary": null,
+    "appStartCommand": "java -jar target/*.jar --server.port=59029",
+    "runnerCommands": [],
+    "baseUrl": "http://localhost:59029",
+    "containerBaseUrl": "http://host.docker.internal:59029",
+    "message": "External validation mode \u2014 the application will be built, started on a dynamic port, and real test runners will execute against the live app."
+  },
+  "execution": {
+    "status": "skipped",
+    "message": "External validation (static_file_server server on http://localhost:53910): 0 tests run, 0 passed, 0 failed.",
+    "startup": {
+      "required": true,
+      "started": true,
+      "port": 53910,
+      "baseUrl": "http://localhost:53910",
+      "server_type": "static_file_server",
+      "serving_dir": "C:\\migrations\\migration_job_copies\\d1330e6d7f904c81b529f1625f503fd8-original\\src\\main\\resources\\static",
+      "message": "Static file server started on port 53910 serving src\\main\\resources\\static"
+    },
+    "runners": [
+      {
+        "tool": "REST_ASSURED",
+        "status": "skipped",
+        "executed": false,
+        "message": "Maven is not available to execute the generated RestAssured test project.",
+        "tests_run": 0,
+        "tests_passed": 0,
+        "tests_failed": 0
+      }
+    ],
+    "tests_run": 0,
+    "tests_passed": 0,
+    "tests_failed": 0,
+    "execution_mode": "external_validation",
+    "base_url": "http://localhost:53910",
+    "server_type": "static_file_server"
+  },
+  "executionDetails": {
+    "status": "skipped",
+    "tests_run": 0,
+    "tests_passed": 0,
+    "tests_failed": 0,
+    "message": "External validation (static_file_server server on http://localhost:53910): 0 tests run, 0 passed, 0 failed.",
+    "runners": [
+      {
+        "tool": "REST_ASSURED",
+        "status": "skipped",
+        "executed": false,
+        "message": "Maven is not available to execute the generated RestAssured test project.",
+        "tests_run": 0,
+        "tests_passed": 0,
+        "tests_failed": 0
+      }
+    ]
+  }
+}
